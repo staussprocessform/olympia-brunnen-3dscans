@@ -1,0 +1,12 @@
+newmtl Material_1
+map_Kd textures/cf3d99a061153e85f2194206ceb4c334.jpg
+Pr 1.00
+newmtl Material_2
+map_Kd textures/ea90fbb557dd5a15f8c3164551f00c0e.jpg
+Pr 1.00
+newmtl Material_3
+map_Kd textures/d23f92c58d1e33e922752e9a4efbed5e.jpg
+Pr 1.00
+newmtl Material_4
+map_Kd textures/6c39606bd909c97d07ffa4c1613880c4.jpg
+Pr 1.00
